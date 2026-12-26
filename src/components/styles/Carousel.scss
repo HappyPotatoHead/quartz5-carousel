@@ -1,8 +1,3 @@
-$background-color-1: rgba(0, 0, 0, 0.5);
-$color-1: white;
-$color-2: #888;
-$background-color-2: white;
-
 .carousel {
   width: 100%;
   display: flex;
@@ -51,7 +46,7 @@ $background-color-2: white;
   p {
     font-size: 0.85rem;
     line-height: 1.6;
-    color: var(--darkgray, $color-2);
+    color: var(--darkgray);
     margin: 0;
   }
 }
@@ -81,7 +76,7 @@ $background-color-2: white;
 
   span {
     font-size: 0.8rem;
-    color: var(--darkgray, $color-2);
+    color: var(--darkgray);
   }
 }
 
@@ -102,7 +97,7 @@ $background-color-2: white;
   padding: 0;
   border: none;
   border-radius: 50%;
-  background-color: $background-color-2;
+  background-color: var(--tertiary);
   opacity: 0.3;
   cursor: pointer;
   transition:
@@ -113,7 +108,7 @@ $background-color-2: white;
 .carousel-dot.active {
   opacity: 1;
   transform: scale(1);
-  background-color: $background-color-2;
+  background-color: --secondary;
 }
 
 .carousel-slide,
@@ -133,4 +128,9 @@ $background-color-2: white;
 
 .carousel-image:active {
   cursor: grabbing;
+}
+
+.lucide-arrow-left,
+.lucide-arrow-right {
+  color: var(--secondary);
 }
