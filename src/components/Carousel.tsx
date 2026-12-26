@@ -5,6 +5,7 @@ import type {
 } from "@quartz-community/types";
 
 import style from "./styles/Carousel.scss";
+import { useState, useRef } from "preact/hooks";
 // import script from "./scripts/carousel";
 
 export interface CarouselImage {
@@ -61,7 +62,8 @@ export default ((userOptions?: CarouselOptions) => {
       dragStart.current = null;
     };
 
-    const current = slides[activeIndex];
+    const current = slides[activeIndex % slides.length];
+    if (!current) return null;
 
     return (
       <section class="carousel">

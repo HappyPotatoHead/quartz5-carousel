@@ -91,7 +91,9 @@
   "quartz": {
     "name": "carousel",
     "displayName": "Carousel",
-    "category": "component",
+    "category": [
+      "component"
+    ],
     "version": "1.0.0",
     "quartzVersion": ">=5.0.0",
     "dependencies": [],
