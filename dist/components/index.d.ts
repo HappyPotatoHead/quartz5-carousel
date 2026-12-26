@@ -1,10 +1,14 @@
 import { QuartzComponent } from '@quartz-community/types';
 
-interface sidebarCarouselOptions {
-    prefix?: string;
-    suffix?: string;
-    className?: string;
+interface CarouselImage {
+    src: string;
+    title?: string;
+    description?: string;
 }
-declare const _default: (opts?: sidebarCarouselOptions) => QuartzComponent;
+interface CarouselOptions {
+    title?: string;
+    images: CarouselImage[];
+}
+declare const _default: (userOptions?: CarouselOptions) => QuartzComponent;
 
-export { _default as sidebarCarousel, type sidebarCarouselOptions };
+export { type CarouselImage as C, _default as Carousel, type CarouselOptions };

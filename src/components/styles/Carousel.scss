@@ -125,7 +125,9 @@ $background-color-2: white;
   background-color: $background-color-2;
   opacity: 0.3;
   cursor: pointer;
-  transition: opacity 200ms ease, transform 200ms ease;
+  transition:
+    opacity 200ms ease,
+    transform 200ms ease;
 }
 
 .carousel-dot.active {
