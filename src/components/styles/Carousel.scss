@@ -60,6 +60,8 @@ $background-color-2: white;
   display: flex;
   align-items: center;
   justify-content: space-between;
+  opacity: 0;
+  transition: all ease-in-out 0.2s;
 
   .carousel-previous,
   .carousel-next {
@@ -81,6 +83,10 @@ $background-color-2: white;
     font-size: 0.8rem;
     color: var(--darkgray, $color-2);
   }
+}
+
+.carousel:hover .carousel-controls {
+  opacity: 1;
 }
 
 .carousel-dots {
