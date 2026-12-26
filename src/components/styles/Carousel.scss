@@ -45,6 +45,7 @@
 
 .carousel-description {
   p {
+    opacity: 0.3;
     font-size: 0.85rem;
     line-height: 1.6;
     color: var(--darkgray);
@@ -81,7 +82,8 @@
   }
 }
 
-.carousel:hover .carousel-controls {
+.carousel:hover .carousel-controls,
+.carousel:hover .carousel-description {
   opacity: 1;
 }
 
