@@ -24,11 +24,6 @@ $background-color-2: white;
     cursor: grabbing;
   }
 
-  &:hover {
-    .carousel-title {
-      opacity: 1;
-    }
-  }
 }
 
 .carousel-track {
@@ -50,26 +45,6 @@ $background-color-2: white;
     display: block;
     pointer-events: none;
     -webkit-user-drag: none;
-  }
-}
-
-.carousel-title {
-  position: absolute;
-  bottom: 0;
-  z-index: 2;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 100%;
-  padding: 0.75rem;
-  background-color: $background-color-1;
-  opacity: 0;
-  transition: opacity 250ms ease;
-
-  h3 {
-    margin: 0;
-    color: $color-1;
-    text-align: center;
   }
 }
 
@@ -132,4 +107,23 @@ $background-color-2: white;
   opacity: 1;
   transform: scale(1);
   background-color: $background-color-2;
+}
+
+.carousel-slide,
+.carousel-description-text {
+  display: none;
+}
+
+.carousel-slide.active,
+.carousel-description-text.active {
+  display: block;
+}
+
+.carousel-image {
+  touch-action: pan-y;
+  cursor: grab;
+}
+
+.carousel-image:active {
+  cursor: grabbing;
 }
