@@ -74,10 +74,10 @@ export default ((userOptions?: CarouselOptions) => {
               stroke-width="2"
               stroke-linecap="round"
               stroke-linejoin="round"
-              class="lucide lucide-arrow-right preview-icon"
+              class="lucide lucide-arrow-left preview-icon"
             >
-              <path d="M5 12h14" />
-              <path d="m12 5 7 7-7 7" />
+              <path d="m12 19-7-7 7-7" />
+              <path d="M19 12H5" />
             </svg>
           </button>
 
