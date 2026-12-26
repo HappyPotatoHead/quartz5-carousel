@@ -100,7 +100,6 @@
     "defaultOrder": 50,
     "defaultEnabled": true,
     "defaultOptions": {
-      "title": "Title goes here",
       "images": []
     },
     "components": {
